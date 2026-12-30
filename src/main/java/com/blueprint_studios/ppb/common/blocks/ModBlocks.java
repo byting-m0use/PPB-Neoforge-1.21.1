@@ -9,6 +9,7 @@ import com.blueprint_studios.ppb.common.blocks.custom.functionality.PlaytimeOsBl
 import com.blueprint_studios.ppb.common.blocks.custom.statue.HuggyWuggyStatue;
 import com.blueprint_studios.ppb.common.blocks.custom.toys.*;
 import com.blueprint_studios.ppb.common.items.ModItems;
+import com.google.errorprone.annotations.Var;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
@@ -17,6 +18,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+import java.util.List;
 import java.util.function.Supplier;
 
 public class ModBlocks {
@@ -106,6 +108,27 @@ public class ModBlocks {
 
     public static DeferredBlock<Block> POPPY_WALLPAPER = registerBlock("poppy_wallpaper",
             () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.PURPLE_WOOL)));
+
+    //GIFT SHOP WALLS
+    public static DeferredBlock<VariantTextureBlock> BASIC_GIFTSHOP_WALL = registerBlock("basic_giftshop_wall",
+            () -> new VariantTextureBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS), List.of(
+                    "basic_giftshop_wall",
+                    "basic_giftshop_wall_lower")));
+
+    public static DeferredBlock<VariantTextureBlock> YELLOW_GIFTSHOP_WALL = registerBlock("yellow_giftshop_wall",
+            () -> new VariantTextureBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS), List.of(
+                    "yellow_giftshop_wall",
+                    "yellow_giftshop_wall_lower")));
+
+    public static DeferredBlock<VariantTextureBlock> BLUE_GIFTSHOP_WALL = registerBlock("blue_giftshop_wall",
+            () -> new VariantTextureBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS), List.of(
+                    "blue_giftshop_wall",
+                    "blue_giftshop_wall_lower")));
+
+    public static DeferredBlock<VariantTextureBlock> RED_GIFTSHOP_WALL = registerBlock("red_giftshop_wall",
+            () -> new VariantTextureBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS), List.of(
+                    "red_giftshop_wall",
+                    "red_giftshop_wall_lower")));
 
     //BRICKS
     public static DeferredBlock<Block> WHITE_BRICKS = registerBlock("white_bricks",

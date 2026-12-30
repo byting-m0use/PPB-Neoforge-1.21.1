@@ -72,6 +72,12 @@
   "block.ppb.metal_barrel_blue": "Metal Barrel (Blue)",
   "block.ppb.metal_barrel_red": "Metal Barrel (Red)",
   "block.ppb.metal_barrel_yellow": "Metal Barrel (Yellow)",
+
+  "block.ppb.basic_giftshop_wall": "Gift Shop Wall",
+  "block.ppb.yellow_giftshop_wall": "Yellow Gift Shop Wall",
+  "block.ppb.blue_giftshop_wall": "Blue Gift Shop Wall",
+  "block.ppb.red_giftshop_wall": "Red Gift Shop Wall",
+
   "block.ppb.huggy_statue": "Huggy Statue",
 
   "tabs.ppb.blocks": "PPT: Blocks",

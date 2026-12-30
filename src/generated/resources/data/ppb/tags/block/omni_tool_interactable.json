@@ -7,6 +7,10 @@
     "ppb:boogie_bot_red",
     "ppb:candy_cat",
     "ppb:limon",
-    "ppb:pet_stone"
+    "ppb:pet_stone",
+    "ppb:basic_giftshop_wall",
+    "ppb:yellow_giftshop_wall",
+    "ppb:blue_giftshop_wall",
+    "ppb:red_giftshop_wall"
   ]
 }

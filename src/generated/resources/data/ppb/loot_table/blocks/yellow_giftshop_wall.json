@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "ppb:big_concrete_tiles"
+          "name": "ppb:yellow_giftshop_wall"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "ppb:blocks/big_concrete_tiles"
+  "random_sequence": "ppb:blocks/yellow_giftshop_wall"
 }

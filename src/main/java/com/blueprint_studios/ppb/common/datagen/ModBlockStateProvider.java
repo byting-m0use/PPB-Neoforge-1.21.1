@@ -2,6 +2,7 @@ package com.blueprint_studios.ppb.common.datagen;
 
 import com.blueprint_studios.ppb.PoppyPlaytimeBlueprintMod;
 import com.blueprint_studios.ppb.common.blocks.ModBlocks;
+import com.blueprint_studios.ppb.common.blocks.custom.VariantTextureBlock;
 import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.level.block.DoorBlock;
@@ -13,6 +14,9 @@ import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.registries.DeferredBlock;
+
+import java.util.ArrayList;
+import java.util.List;
 
 public class ModBlockStateProvider extends BlockStateProvider {
     public ModBlockStateProvider(PackOutput output, ExistingFileHelper exFileHelper) {
@@ -87,6 +91,11 @@ public class ModBlockStateProvider extends BlockStateProvider {
         slabBlock(ModBlocks.GREY_BRICK_SLAB.get(), blockTexture(ModBlocks.GREY_BRICKS.get()), blockTexture(ModBlocks.GREY_BRICKS.get()));
         blockItem(ModBlocks.GREY_BRICK_SLAB);
         blockItem(ModBlocks.GREY_BRICK_STAIRS);
+
+        variantTextureWithBlockItem(ModBlocks.BASIC_GIFTSHOP_WALL);
+        variantTextureWithBlockItem(ModBlocks.YELLOW_GIFTSHOP_WALL);
+        variantTextureWithBlockItem(ModBlocks.BLUE_GIFTSHOP_WALL);
+        variantTextureWithBlockItem(ModBlocks.RED_GIFTSHOP_WALL);
     }
 
     private void blockWithItem(DeferredBlock<?> deferredBlock){
@@ -98,7 +107,6 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
         BlockModelBuilder model = models().cubeAll(name, modLoc("block/" + name)).renderType("translucent");
         simpleBlock(deferredBlock.get(), model);
-        //simpleBlockItem(deferredBlock.get(), cubeAll(deferredBlock.get()));
         blockItem(deferredBlock);
     }
 
@@ -162,5 +170,32 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
     private void blockItem(DeferredBlock<?> deferredBlock){
         simpleBlockItem(deferredBlock.get(), new ModelFile.UncheckedModelFile("ppb:block/" + deferredBlock.getId().getPath()));
+    }
+
+    private void variantTextureWithBlockItem(DeferredBlock<?> deferredBlock){
+        if(!(deferredBlock.get() instanceof VariantTextureBlock block)){
+            System.err.println(deferredBlock.getId().getPath() + " is not a VariantTextureBlock");
+            return;
+        }
+
+        String name = deferredBlock.getId().getPath();
+        List<ModelFile> models = new ArrayList<>();
+
+        for(int i = 0; i < block.getTextures().size(); i++){
+            String texture = block.getTextures().get(i);
+
+            ModelFile model = models().cubeAll(name + "_variant_" + i, modLoc("block/" + texture));
+            models.add(model);
+        }
+
+        getVariantBuilder(block).forAllStates(state -> {
+            int textureIndex = state.getValue(VariantTextureBlock.TEXTURE);
+
+            ModelFile model = models.get(textureIndex % models.size());
+
+            return ConfiguredModel.builder().modelFile(model).build();
+        });
+
+        simpleBlockItem(block, models.getFirst());
     }
 }

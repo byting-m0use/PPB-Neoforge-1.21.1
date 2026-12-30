@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "ppb:block/black_white_tiles"
+    "all": "ppb:block/yellow_giftshop_wall"
   }
 }

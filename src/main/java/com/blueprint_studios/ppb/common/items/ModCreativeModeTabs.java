@@ -28,6 +28,11 @@ public class ModCreativeModeTabs {
 
                         output.accept(ModBlocks.BASIC_WALLS_WHITE);
 
+                        output.accept(ModBlocks.BASIC_GIFTSHOP_WALL);
+                        output.accept(ModBlocks.RED_GIFTSHOP_WALL);
+                        output.accept(ModBlocks.BLUE_GIFTSHOP_WALL);
+                        output.accept(ModBlocks.YELLOW_GIFTSHOP_WALL);
+
                         output.accept(Blocks.BRICKS);
 
                         output.accept(ModBlocks.BIG_BRICK_TILES);

@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "ppb:small_brick_tiles"
+          "name": "ppb:red_giftshop_wall"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "ppb:blocks/small_brick_tiles"
+  "random_sequence": "ppb:blocks/red_giftshop_wall"
 }

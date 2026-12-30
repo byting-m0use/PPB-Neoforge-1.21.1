@@ -6,6 +6,7 @@ import com.blueprint_studios.ppb.common.util.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import org.jetbrains.annotations.Nullable;
@@ -47,7 +48,8 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.BLUE_CONCRETE_TILES.get())
                 .add(ModBlocks.YELLOW_CONCRETE_TILES.get())
                 .add(ModBlocks.RED_CONCRETE_TILES.get())
-                .add(ModBlocks.YB_CAUTION_BLOCK.get());
+                .add(ModBlocks.YB_CAUTION_BLOCK.get())
+        ;
 
 
 
@@ -60,6 +62,17 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.CANDY_CAT.get())
                 .add(ModBlocks.LIMON.get())
                 .add(ModBlocks.PET_STONE.get())
+                .add(ModBlocks.BASIC_GIFTSHOP_WALL.get())
+                .add(ModBlocks.YELLOW_GIFTSHOP_WALL.get())
+                .add(ModBlocks.BLUE_GIFTSHOP_WALL.get())
+                .add(ModBlocks.RED_GIFTSHOP_WALL.get())
+        ;
+
+        tag(BlockTags.MINEABLE_WITH_AXE)
+                .add(ModBlocks.BASIC_GIFTSHOP_WALL.get())
+                .add(ModBlocks.YELLOW_GIFTSHOP_WALL.get())
+                .add(ModBlocks.BLUE_GIFTSHOP_WALL.get())
+                .add(ModBlocks.RED_GIFTSHOP_WALL.get())
         ;
     }
 }

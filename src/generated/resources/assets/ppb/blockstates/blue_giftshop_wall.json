@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "texture=0": {
+      "model": "ppb:block/blue_giftshop_wall_variant_0"
+    },
+    "texture=1": {
+      "model": "ppb:block/blue_giftshop_wall_variant_1"
+    },
+    "texture=10": {
+      "model": "ppb:block/blue_giftshop_wall_variant_0"
+    },
+    "texture=11": {
+      "model": "ppb:block/blue_giftshop_wall_variant_1"
+    },
+    "texture=12": {
+      "model": "ppb:block/blue_giftshop_wall_variant_0"
+    },
+    "texture=13": {
+      "model": "ppb:block/blue_giftshop_wall_variant_1"
+    },
+    "texture=14": {
+      "model": "ppb:block/blue_giftshop_wall_variant_0"
+    },
+    "texture=15": {
+      "model": "ppb:block/blue_giftshop_wall_variant_1"
+    },
+    "texture=2": {
+      "model": "ppb:block/blue_giftshop_wall_variant_0"
+    },
+    "texture=3": {
+      "model": "ppb:block/blue_giftshop_wall_variant_1"
+    },
+    "texture=4": {
+      "model": "ppb:block/blue_giftshop_wall_variant_0"
+    },
+    "texture=5": {
+      "model": "ppb:block/blue_giftshop_wall_variant_1"
+    },
+    "texture=6": {
+      "model": "ppb:block/blue_giftshop_wall_variant_0"
+    },
+    "texture=7": {
+      "model": "ppb:block/blue_giftshop_wall_variant_1"
+    },
+    "texture=8": {
+      "model": "ppb:block/blue_giftshop_wall_variant_0"
+    },
+    "texture=9": {
+      "model": "ppb:block/blue_giftshop_wall_variant_1"
+    }
+  }
+}

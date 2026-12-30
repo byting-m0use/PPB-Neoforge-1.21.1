@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "ppb:black_grey_tiles"
+          "name": "ppb:blue_giftshop_wall"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "ppb:blocks/black_grey_tiles"
+  "random_sequence": "ppb:blocks/blue_giftshop_wall"
 }

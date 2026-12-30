@@ -96,6 +96,11 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.METAL_BARREL_YELLOW.get());
         dropSelf(ModBlocks.METAL_BARREL_RED.get());
 
+        dropSelf(ModBlocks.BASIC_GIFTSHOP_WALL.get());
+        dropSelf(ModBlocks.YELLOW_GIFTSHOP_WALL.get());
+        dropSelf(ModBlocks.BLUE_GIFTSHOP_WALL.get());
+        dropSelf(ModBlocks.RED_GIFTSHOP_WALL.get());
+
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {
