@@ -80,11 +80,12 @@
 
   "block.ppb.huggy_statue": "Huggy Statue",
 
-  "tabs.ppb.blocks": "PPT: Blocks",
-  "tabs.ppb.decor": "PPT: Decor",
-  "tabs.ppb.utility": "PPT: Utility",
-  "tabs.ppb.statues": "PPT: Statues",
+  "tabs.ppb.blocks": "PPB: Blocks",
+  "tabs.ppb.decor": "PPB: Decor",
+  "tabs.ppb.utility": "PPB: Utility",
+  "tabs.ppb.statues": "PPB: Statues",
   "tabs.ppb.monsters": "PPB: Monsters",
 
-  "sounds.ppb.limon": "Limon"
+  "sounds.ppb.limon": "Limon",
+  "tooltip.ppb.variants": "%s Variants use the Omni-Tool to cycle through them"
 }

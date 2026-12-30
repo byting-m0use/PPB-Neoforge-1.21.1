@@ -1,6 +1,10 @@
 package com.blueprint_studios.ppb.common.blocks.custom;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
@@ -38,6 +42,12 @@ public class VariantTextureBlock extends Block implements WrenchInteractable {
     }
 
     @Override
+    public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
+        tooltipComponents.add(Component.translatable("tooltip.ppb.variants", textures.size()));
+        super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);
+    }
+
+    @Override
     public void wrenchInteract(Level level, BlockPos pos, BlockState state) {
         int value = state.getValue(TEXTURE);
         int next = (value + 1) % textures.size();
@@ -49,4 +59,6 @@ public class VariantTextureBlock extends Block implements WrenchInteractable {
     public List<String> getTextures() {
         return List.copyOf(textures);
     }
+
+
 }
